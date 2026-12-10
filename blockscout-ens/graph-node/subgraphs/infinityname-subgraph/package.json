@@ -16,6 +16,8 @@
   },
   "devDependencies": {
     "matchstick-as": "0.5.0"
+  },
+  "resolutions": {
+    "tar": "8.1.7"
   }
 }
-
